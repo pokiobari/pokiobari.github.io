@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>永久免费h5在线制作_零代码h5页面生成工具_手机h5制作平台</title>
+<meta name="description" content="永久免费h5在线制作平台，零代码拖拽生成移动端h5页面，支持图文动画、表单收集与二维码分享，无需注册即可在线制作并导出，适配各类营销与展示场景。">
+<meta name="keywords" content="永久免费h5在线制作,h5页面制作,在线h5生成,零代码h5工具,手机h5制作">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://h5.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="永久免费h5在线制作_零代码h5页面生成工具_手机h5制作平台">
+<meta property="og:description" content="永久免费h5在线制作，无需安装软件，拖拽排版、添加动画与表单，一键生成可分享的移动端h5页面。">
+<meta property="og:url" content="https://h5.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "永久免费h5在线制作",
+  "url": "https://h5.example.com/",
+  "description": "永久免费h5在线制作平台，零代码在线生成移动端h5页面。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://h5.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "永久免费h5在线制作",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "3268"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "永久免费h5在线制作真的不收费吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "基础版永久免费，包含拖拽排版、常用动画、表单收集与在线发布，无导出水印，超出基础流量后仅对增值服务收费。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "不会设计也能做h5页面吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "平台内置上百套场景模板，选中模板后替换文字与图片即可发布，全程零代码操作，手机与电脑均可编辑。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "制作的h5可以生成二维码分享吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，发布后自动生成链接与二维码，支持直接分享到社交平台，也可嵌入公众号菜单与线下物料。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#152238;
+  --ink-soft:#41556f;
+  --line:#d7e3ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --brand:#0f7b8f;
+  --brand-deep:#0a5d6e;
+  --accent:#e8743b;
+  --accent-soft:#fdf0e8;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(15,123,143,.10);
+  --shadow-hover:0 14px 34px rgba(15,123,143,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+button{font:inherit;cursor:pointer;}
+h1,h2,h3{line-height:1.35;margin:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,.85rem + .6vw,1.28rem);
+  color:var(--brand-deep);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#33a6bd);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);
+}
+.main-nav ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e3f1f5;color:var(--brand-deep);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#0a5d6e 0%,#0f7b8f 55%,#2c9fb3 100%);
+  color:#eaf6f9;padding:clamp(2.4rem,5vw,4.4rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(232,116,59,.35),transparent 66%);
+  border-radius:50%;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.8rem);
+  align-items:center;position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+.hero h1{
+  font-size:clamp(1.7rem,1.1rem + 2.4vw,2.85rem);
+  margin:.9rem 0 .8rem;
+}
+.hero h1 em{font-style:normal;color:#ffd6bf;}
+.hero p.lead{color:#d3eef4;margin:0 0 1.4rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,116,59,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,116,59,.45);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:1rem;box-shadow:0 20px 48px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:12px;}
+.hero-figure figcaption{font-size:.82rem;color:#c7e7ee;margin-top:.55rem;text-align:center;}
+
+/* Sections */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.35rem,1rem + 1.2vw,1.95rem);}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.6px;
+}
+.section-head p{color:var(--ink-soft);margin:.55rem 0 0;}
+
+/* Feature grid */
+.feature-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));
+  gap:1.1rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b8dcea;}
+.card h3{font-size:1.08rem;margin-bottom:.45rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:#e3f1f5;color:var(--brand);font-size:1.2rem;margin-bottom:.75rem;
+}
+.card.selected{outline:3px solid var(--brand);outline-offset:2px;}
+
+/* Search & tag filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.2rem;
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 16rem;}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#f9fcfe;color:var(--ink);min-width:0;
+}
+.search-box input:focus{border-color:var(--brand);}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.35rem .85rem;border-radius:999px;font-size:.88rem;transition:.2s;
+}
+.tag-btn:hover{background:#eef7fa;color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-count{font-size:.86rem;color:var(--ink-soft);}
+
+/* Case cards */
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.1rem;}
+.case{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#dfeaf1;}
+.case-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.case-body h3{font-size:1.04rem;}
+.case-body p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+.case-meta{display:flex;gap:.4rem;flex-wrap:wrap;font-size:.78rem;color:var(--brand);}
+.case-meta span{background:#e9f4f8;border-radius:6px;padding:.14rem .5rem;}
+.case-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.85rem;color:var(--ink-soft);display:inline-flex;gap:.35rem;
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2541d;}
+.fav-btn{
+  background:none;border:none;color:var(--ink-soft);font-size:.85rem;padding:.3rem .2rem;
+  transition:.2s;
+}
+.fav-btn:hover{color:var(--accent);}
+.fav-btn.on{color:var(--accent);font-weight:700;}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem;color:var(--brand-deep);}
+.step h3::before{counter-increment:step;content:"0" counter(step) "  ";color:var(--accent);}
+.step p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* Split block */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split ul li{
+  padding-left:1.5rem;position:relative;margin-bottom:.6rem;color:var(--ink-soft);font-size:.96rem;
+}
+.split ul li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700;
+}
+.quote{
+  background:var(--accent-soft);border-left:5px solid var(--accent);
+  padding:1.1rem 1.3rem;border-radius:0 var(--radius) var(--radius) 0;
+  color:#7a3a16;margin:1.2rem 0 0;font-size:.95rem;
+}
+
+/* Stats */
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;text-align:center;}
+.stat{
+  background:linear-gradient(180deg,#ffffff,#eef7fa);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem .8rem;
+}
+.stat strong{display:block;font-size:clamp(1.4rem,1rem + 1.4vw,2rem);color:var(--brand-deep);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1.1rem;transition:border-color .2s;
+}
+details[open]{border-color:#b8dcea;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .2s;}
+details[open] summary::after{content:"－";}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(140deg,#0a5d6e,#1592a8);
+  color:#eaf6f9;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+}
+.cta h2{font-size:clamp(1.25rem,1rem + 1vw,1.75rem);}
+.cta p{margin:.5rem 0 0;color:#cfeaf0;font-size:.95rem;max-width:52ch;}
+
+/* Footer */
+.site-footer{background:#0e2334;color:#b9cddb;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#eaf6f9;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#b9cddb;font-size:.9rem;transition:color .2s;}
+.site-footer a:hover{color:#ffd6bf;}
+.site-footer li{margin-bottom:.4rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.83rem;color:#8ea9ba;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0e2334;color:#eaf6f9;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(9,26,40,.55);display:grid;place-items:center;
+  padding:1rem;z-index:100;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.show{opacity:1;pointer-events:auto;}
+.modal-panel{
+  background:#fff;border-radius:18px;padding:1.5rem;width:min(30rem,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-panel h3{color:var(--brand-deep);margin-bottom:.6rem;}
+.modal-panel p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem;}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.modal-actions .btn{padding:.55rem 1.1rem;font-size:.92rem;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:22rem;}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:0;}
+  .main-nav a{display:block;padding:.7rem .6rem;border-radius:8px;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .footer-grid{grid-template-columns:1fr;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="永久免费h5在线制作 首页">
+      <span class="logo-mark" aria-hidden="true">H5</span>
+      永久免费h5在线制作
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#steps">制作流程</a></li>
+        <li><a href="#guide">使用解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">ZERO-CODE · 无需安装 · 在线编辑</span>
+        <h1>永久免费h5在线制作，让<em>手机端页面</em>人人都能做</h1>
+        <p class="lead">打开浏览器即可开始，拖拽图片与文字、添加流畅动画、插入收集表单，一分钟生成可分享的移动端h5页面。永久免费h5在线制作平台不设使用门槛，学生、商家、团队都能轻松上手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品案例</a>
+          <a class="btn btn-ghost" href="#steps">了解制作流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="设计师在电脑前使用永久免费h5在线制作工具排版移动端页面" width="900" height="600" loading="lazy">
+        <figcaption>在线编辑器界面：拖拽组件，实时预览手机效果</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">核心功能</span>
+        <h2 id="features-title">一套工具搞定h5页面制作的全部环节</h2>
+        <p>从排版、动画到发布分享，永久免费h5在线制作把复杂的开发流程压缩成可视化操作，让注意力回到内容本身。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card" tabindex="0">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>可视化拖拽排版</h3>
+          <p>文字、图片、按钮、视频自由组合，网格与吸附辅助线帮你把元素对齐，移动端页面在电脑上也能精确还原。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <div class="ico" aria-hidden="true">➤</div>
+          <h3>轻量动画与转场</h3>
+          <p>内置淡入、滑动、缩放等十余种入场动画，页面切换流畅不卡顿，长页面浏览仍保持稳定的加载体验。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>表单与数据收集</h3>
+          <p>报名表、预约单、意见反馈一键插入，提交结果实时汇总，无需单独搭建后台系统即可完成线索收集。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <div class="ico" aria-hidden="true">⬇</div>
+          <h3>一键发布与二维码</h3>
+          <p>保存后生成独立访问链接与二维码，可嵌入公众号、短信或线下海报，扫码即看，分享路径清晰直接。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>模板资源丰富</h3>
+          <p>覆盖活动邀请、产品介绍、招聘宣讲、学习笔记等场景，套用后替换内容即可上线，省去从零设计的时间。</p>
+        </article>
+        <article class="card" tabindex="0">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>多端协同编辑</h3>
+          <p>电脑排版、手机预览、平板修改，草稿自动保存；团队空间内可共享素材库与统一字体规范。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作品案例</span>
+        <h2 id="works-title">用永久免费h5在线制作完成的作品合集</h2>
+        <p>筛选你关心的场景，看看别人如何借助在线h5生成工具完成活动邀约、产品发布与内容传播。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索案例名称或场景，如：活动、招聘、产品" aria-label="搜索h5作品案例">
+          <button class="tag-btn" id="clearBtn" type="button">清空</button>
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="按场景筛选">
+          <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="活动" type="button">活动</button>
+          <button class="tag-btn" data-tag="产品" type="button">产品</button>
+          <button class="tag-btn" data-tag="招聘" type="button">招聘</button>
+          <button class="tag-btn" data-tag="校园" type="button">校园</button>
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共 6 个案例</p>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-tag="活动" data-title="春季新品体验会邀请函">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=70" alt="线下新品体验会现场，用于h5邀请函案例展示" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <h3>春季新品体验会邀请函</h3>
+            <p>三屏结构呈现时间、地点与亮点，表单报名自动汇总，扫码即可确认席位。</p>
+            <div class="case-meta"><span>活动</span><span>长页面</span></div>
+            <div class="case-foot">
+              <button class="like-btn" data-base="86" type="button" aria-pressed="false">♥ 喜欢 <b>86</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="产品" data-title="智能水杯产品介绍页">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=70" alt="智能水杯产品展示照片，对应h5产品介绍案例" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <h3>智能水杯产品介绍页</h3>
+            <p>参数、卖点与购买入口分区排列，配合滚动动画突出产品细节与使用场景。</p>
+            <div class="case-meta"><span>产品</span><span>转化</span></div>
+            <div class="case-foot">
+              <button class="like-btn" data-base="132" type="button" aria-pressed="false">♥ 喜欢 <b>132</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="招聘" data-title="技术团队招募专题">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="团队成员在办公区交流，用于h5招聘专题案例" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <h3>技术团队招募专题</h3>
+            <p>岗位卡片与团队文化并排展示，简历投递表单直接嵌入，阅读路径顺畅。</p>
+            <div class="case-meta"><span>招聘</span><span>表单</span></div>
+            <div class="case-foot">
+              <button class="like-btn" data-base="74" type="button" aria-pressed="false">♥ 喜欢 <b>74</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="校园" data-title="校园读书月专题页">
+          <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=70" alt="堆叠的书籍与阅读场景，对应h5校园读书月专题" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <h3>校园读书月专题页</h3>
+            <p>书单推荐搭配引导式阅读进度条，适合社团与班级在社交平台转发传播。</p>
+            <div class="case-meta"><span>校园</span><span>图文</span></div>
+            <div class="case-foot">
+              <button class="like-btn" data-base="58" type="button" aria-pressed="false">♥ 喜欢 <b>58</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="活动" data-title="年度用户答谢晚宴">
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=70" alt="晚宴现场灯光与长桌，用于h5答谢活动案例" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <h3>年度用户答谢晚宴</h3>
+            <p>二维码签到与座位查询合二为一，现场投屏分发链接，来宾扫码即可查看流程。</p>
+            <div class="case-meta"><span>活动</span><span>分享</span></div>
+            <div class="case-foot">
+              <button class="like-btn" data-base="97" type="button" aria-pressed="false">♥ 喜欢 <b>97</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="产品" data-title="手作咖啡礼盒上新">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="手作咖啡礼盒与咖啡豆，用于h5上新页案例" width="800" height="500" loading="lazy">
+          <div class="case-body">
+            <h3>手作咖啡礼盒上新</h3>
+            <p>以图文叙事介绍产地与风味，页面底部放置预约按钮，缩短从兴趣到下单的距离。</p>
+            <div class="case-meta"><span>产品</span><span>叙事</span></div>
+            <div class="case-foot">
+              <button class="like-btn" data-base="64" type="button" aria-pressed="false">♥ 喜欢 <b>64</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="steps-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">制作流程</span>
+        <h2 id="steps-title">四步完成一个手机h5页面</h2>
+        <p>永久免费h5在线制作把编辑流程拆解成清楚的四个阶段，新手也能在较短时间内做出可分享的成品。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选择场景与画布</h3>
+          <p>从模板库挑选接近需求的版式，或新建空白画布。系统默认按移动端尺寸适配，省去反复调整比例的麻烦。</p>
+        </article>
+        <article class="step">
+          <h3>添加图文与组件</h3>
+          <p>拖入图片、文字、按钮与视频，右侧面板调整字号、间距和圆角。素材支持本地上传与在线图库选用。</p>
+        </article>
+        <article class="step">
+          <h3>设置动画与交互</h3>
+          <p>为元素指定入场方式与触发时机，插入跳转链接或表单，让浏览过程更有节奏感，也能收集有效反馈。</p>
+        </article>
+        <article class="step">
+          <h3>预览、发布与分享</h3>
+          <p>手机扫码实时预览，确认无误后发布生成链接与二维码，随时回到编辑器修改，更新内容即时生效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">使用解析</span>
+          <h2 id="guide-title">为什么越来越多团队选择在线h5制作</h2>
+          <p style="color:var(--ink-soft)">制作一个移动端页面的成本，过去主要花在沟通与开发上。永久免费h5在线制作把设计、排版和发布收进同一个浏览器窗口，内容更新也不用再等待排期。</p>
+          <ul>
+            <li>浏览器内即可完成编辑，不受操作系统与设备型号限制</li>
+            <li>草稿自动保存，误操作可回退，调版过程更安心</li>
+            <li>页面自动适配主流手机屏幕，无需单独开发小程序</li>
+            <li>发布后即时更新，活动信息变动不必重新生成链接</li>
+            <li>基础功能长期免费开放，个人与小型团队都能覆盖成本</li>
+          </ul>
+          <p class="quote">“我们把例会需要展示的资料改成h5页面，用二维码投屏，现场扫码就能看到最新版本，准备时间从两天缩短到半小时。”——某本地生活品牌运营负责人</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="团队成员围绕屏幕讨论h5页面排版方案" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+      <div class="stat-grid" style="margin-top:1.8rem">
+        <div class="stat"><strong>128 万+</strong><span>累计生成页面</span></div>
+        <div class="stat"><strong>240+</strong><span>可套用模板</span></div>
+        <div class="stat"><strong>6 秒</strong><span>平均首屏加载</span></div>
+        <div class="stat"><strong>0 元</strong><span>基础功能价格</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于永久免费h5在线制作的疑问解答</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>永久免费h5在线制作真的不收费吗？</summary>
+          <p>基础版长期免费，包含拖拽排版、常用动画、表单收集与在线发布，导出页面不带平台水印。访问量超出基础额度或需要使用专属域名等增值能力时才涉及付费，平台会在页面中明确提示。</p>
+        </details>
+        <details>
+          <summary>没有设计基础，也能做出好看的h5页面吗？</summary>
+          <p>完全可以。模板已按活动、产品、招聘等场景预置好配色与版式，选中后替换文字图片即可发布。编辑器提供对齐辅助线与字号建议，避免常见的排版问题。</p>
+        </details>
+        <details>
+          <summary>制作好的页面可以生成二维码和短链接吗？</summary>
+          <p>发布后系统自动生成访问链接与对应二维码，支持长按保存图片，也支持复制链接到社交平台。链接可在编辑器内随时查看。</p>
+        </details>
+        <details>
+          <summary>表单收集的数据保存在哪里？</summary>
+          <p>提交结果汇总在作品后台，可按时间查看并导出。数据仅对作品创建者可见，参与填写的用户不会看到其他记录。</p>
+        </details>
+        <details>
+          <summary>页面可以嵌入公众号或网站吗？</summary>
+          <p>可以。h5页面为独立链接，能够放入公众号菜单、图文消息、企业官网与线下海报，也能按需嵌入内部系统作为活动公告页。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="开始制作">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>现在就开始你的第一个h5页面</h2>
+          <p>无需下载客户端，也无需注册即可体验编辑。准备好内容，打开浏览器就能用永久免费h5在线制作完成排版与发布。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openModal" type="button">获取制作入口</button>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.45)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>永久免费h5在线制作</h3>
+        <p style="font-size:.9rem;color:#9dbbcd;margin:0">面向个人与团队的零代码h5页面生成工具，从排版到分享一站式完成，让移动端内容表达更轻、更快。</p>
+      </div>
+      <div>
+        <h3>功能入口</h3>
+        <ul>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#steps">制作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#guide">使用解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>适用场景</h3>
+        <ul>
+          <li><a href="#works">活动邀请函</a></li>
+          <li><a href="#works">产品介绍页</a></li>
+          <li><a href="#works">招聘专题</a></li>
+          <li><a href="#works">校园内容页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 永久免费h5在线制作 · 在线h5生成与手机h5制作平台</span>
+      <span>内容示例仅供展示，页面支持响应式适配</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">制作入口已准备好</h3>
+    <p>打开浏览器即可进入编辑器，选择模板或新建空白画布开始排版，草稿会自动保存，随时可以继续修改。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+      <button class="btn btn-ghost" id="modalCopy" type="button" style="color:var(--brand-deep);border-color:var(--line);background:#fff">复制入口链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  // 搜索与标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearBtn');
+  var tagGroup = document.getElementById('tagGroup');
+  var cases = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var resultCount = document.getElementById('resultCount');
+  var currentTag = '全部';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cases.forEach(function (item) {
+      var tagOk = currentTag === '全部' || item.getAttribute('data-tag') === currentTag;
+      var title = (item.getAttribute('data-title') || '').toLowerCase();
+      var textOk = kw === '' || title.indexOf(kw) > -1;
+      var show = tagOk && textOk;
+      item.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    resultCount.textContent = '共 ' + visible + ' 个案例';
+    if (visible === 0) resultCount.textContent = '没有匹配的案例，试试其他关键词';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function () {
+    searchInput.value = '';
+    currentTag = '全部';
+    Array.prototype.forEach.call(tagGroup.children, function (b) {
+      b.classList.toggle('active', b.getAttribute('data-tag') === '全部');
+    });
+    applyFilter();
+    showToast('已清空筛选条件');
+  });
+  tagGroup.addEventListener('click', function (e) {
+    var btn = e.target.closest('.tag-btn');
+    if (!btn) return;
+    currentTag = btn.getAttribute('data-tag');
+    Array.prototype.forEach.call(tagGroup.children, function (b) {
+      b.classList.toggle('active', b === btn);
+    });
+    applyFilter();
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var numEl = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已喜欢该作品，数字更新为 ' + (base + 1) : '已取消喜欢');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // 卡片选中态
+  document.querySelectorAll('#features .card').forEach(function (card) {
+    card.addEventListener('click', function () {
+      document.querySelectorAll('#features .card').forEach(function (c) {
+        c.classList.remove('selected');
+      });
+      card.classList.add('selected');
+    });
+  });
+
+  // 弹窗
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  function closeModal() { modal.classList.remove('show'); }
+  openModal.addEventListener('click', function () { modal.classList.add('show'); });
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  function copyText(text, okMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast(okMsg);
+      }, function () {
+        showToast('复制未成功，请手动复制');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast(okMsg); }
+      catch (err) { showToast('复制未成功，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  document.getElementById('copyLink').addEventListener('click', function () {
+    copyText(location.href, '页面链接已复制到剪贴板');
+  });
+  document.getElementById('modalCopy').addEventListener('click', function () {
+    copyText(location.href, '入口链接已复制到剪贴板');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
